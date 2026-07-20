@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio de Vicente Carrasco — Analista Programador y estudiante de Ingeniería en Informática." />
+    <title>Vicente Carrasco — Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="nav shell">
+      <a class="brand" href="#inicio">VC<span>.</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#proyectos" data-i18n="navWork">Proyectos</a>
+        <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="language" type="button" aria-label="Change language">ES <i>/</i> EN</button>
+        <button class="theme-toggle" type="button" aria-label="Cambiar tema">◐</button>
+        <a class="github-link" href="https://github.com/vichinho" target="_blank" rel="noopener" aria-label="GitHub de Vicente">GH ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero shell" id="inicio">
+        <p class="kicker intro" data-i18n="availability">Disponible para oportunidades · 2026</p>
+        <div class="hero-orb" aria-hidden="true"><span></span><span></span></div>
+        <div class="hero-content">
+          <p class="intro hero-pretitle" data-i18n="role">Analista Programador · Estudiante de Ingeniería en Informática</p>
+          <h1 class="intro" data-i18n="heroTitle">Desarrollo software<br /><em>que resuelve.</em></h1>
+          <div class="hero-bottom intro">
+            <p data-i18n="heroText">Transformo ideas en experiencias web funcionales, claras y cuidadas hasta en el último detalle.</p>
+            <a class="arrow-link" href="#proyectos"><span data-i18n="explore">Explorar proyectos</span> <b>↓</b></a>
+          </div>
+        </div>
+        <p class="hero-number" aria-hidden="true">01 / 04</p>
+      </section>
+
+      <section class="work shell" id="proyectos">
+        <div class="section-top reveal">
+          <p class="kicker" data-i18n="workLabel">Selección de trabajo</p>
+          <p class="section-note" data-i18n="workNote">Una selección de proyectos personales y colaborativos.</p>
+        </div>
+        <div class="work-list">
+          <a class="work-item reveal" href="https://github.com/Fullstack3RedNorte/rednorte-docker-test" target="_blank" rel="noopener">
+            <span class="work-id">01</span><h2>Red Norte</h2><p data-i18n="rednorte">Entorno Docker</p><span class="work-arrow">↗</span>
+          </a>
+          <a class="work-item reveal" href="https://github.com/vichinho/pix" target="_blank" rel="noopener">
+            <span class="work-id">02</span><h2>Pix</h2><p data-i18n="pix">Aplicación TypeScript</p><span class="work-arrow">↗</span>
+          </a>
+          <a class="work-item reveal" href="https://github.com/vichinho/dosimetros-sistema" target="_blank" rel="noopener">
+            <span class="work-id">03</span><h2>Dosímetros</h2><p data-i18n="dosimeters">Sistema Java</p><span class="work-arrow">↗</span>
+          </a>
+          <a class="work-item reveal" href="https://github.com/vichinho/freelancer-income-tracker" target="_blank" rel="noopener">
+            <span class="work-id">04</span><h2>Income Tracker</h2><p data-i18n="tracker">Finanzas para freelancers</p><span class="work-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="about shell" id="sobre-mi">
+        <div class="about-intro reveal">
+          <p class="kicker" data-i18n="aboutLabel">Un poco sobre mí</p>
+          <h2 data-i18n="aboutTitle">Pensamiento técnico.<br /><em>Mejora continua.</em></h2>
+        </div>
+        <div class="about-details reveal">
+          <p data-i18n="aboutText">Soy Vicente Carrasco, Analista Programador y estudiante de Ingeniería en Informática. Me interesa crear software útil, bien estructurado y fácil de usar; siempre con ganas de aprender una herramienta nueva.</p>
+          <a class="text-link" href="./VicenteCarrascoCV.pdf" target="_blank" rel="noopener"><span data-i18n="cv">Ver currículum</span> ↗</a>
+        </div>
+      </section>
+
+      <section class="stack shell">
+        <div class="section-top reveal"><p class="kicker" data-i18n="stackLabel">Tecnologías</p><p class="section-note" data-i18n="stackNote">Herramientas que uso y continúo explorando.</p></div>
+        <ul class="stack-list reveal" aria-label="Tecnologías conocidas">
+          <li>TypeScript</li><li>JavaScript</li><li>Java</li><li>Python</li><li>PHP</li><li>Kotlin</li><li>HTML / CSS</li><li>React</li><li>Node.js</li><li>Docker</li><li>PostgreSQL</li><li>MySQL</li><li>Git</li><li>REST APIs</li><li>Microservices</li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="shell contact-inner reveal">
+          <p class="kicker" data-i18n="contactLabel">¿Tienes una idea?</p>
+          <a href="mailto:vishocarrasco@gmail.com" class="contact-title" data-i18n="contactTitle">Conversemos<span>↗</span></a>
+          <div class="contact-footer">
+            <p>© 2026 Vicente Carrasco</p>
+            <a href="https://github.com/vichinho" target="_blank" rel="noopener">GitHub</a>
+            <p>Concepción, Chile</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
